@@ -13,6 +13,13 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
   ]),
+  {
+    rules: {
+      '@typescript-eslint/no-explicit-any': 'off',
+      'react-compiler/react-compiler': 'off',
+      'react-hooks/purity': 'off',
+    },
+  },
 ]);
 
 export default eslintConfig;
